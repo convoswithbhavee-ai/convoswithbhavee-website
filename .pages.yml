@@ -76,6 +76,26 @@ content:
       - name: published
         label: Published
         type: boolean
+        
+      - name: takeaway_1
+        label: Key Takeaway 1
+        type: string
+
+      - name: takeaway_2
+        label: Key Takeaway 2
+        type: string
+
+      - name: takeaway_3
+        label: Key Takeaway 3
+        type: string
+
+      - name: takeaway_4
+        label: Key Takeaway 4
+        type: string
+
+      - name: takeaway_5
+        label: Key Takeaway 5
+        type: string
 
   - name: host
     label: Meet Bhavee
