@@ -13,19 +13,23 @@ content:
       - name: title
         label: Main Heading
         type: string
+
       - name: subtitle
         label: Subtitle
         type: string
+
       - name: description
         label: Homepage Description
         type: text
+
       - name: hero_image
         label: Homepage Banner Photo
         type: image
+
       - name: website_logo
         label: Website Logo
         type: image
-        
+
       - name: pillar_image_1
         label: The Untold Story Image
         type: image
@@ -37,6 +41,7 @@ content:
       - name: pillar_image_3
         label: The Perspective Image
         type: image
+
   - name: episodes
     label: Podcast Episodes
     type: collection
@@ -47,21 +52,27 @@ content:
         label: Episode Title
         type: string
         required: true
+
       - name: guest
         label: Guest Name
         type: string
+
       - name: profession
         label: Guest Profession
         type: string
+
       - name: description
         label: Episode Description
         type: text
+
       - name: thumbnail
         label: Episode Thumbnail
         type: image
+
       - name: youtube_url
         label: YouTube Video Link
         type: string
+
       - name: published
         label: Published
         type: boolean
@@ -75,29 +86,38 @@ content:
       - name: name
         label: Host Name
         type: string
+
       - name: biography
         label: About Bhavee
         type: text
+
       - name: portrait
+        label: Host Photograph
+        type: image
+
       - name: moment_video_1
         label: Beyond the Microphone - Video 1
         type: file
         options:
-          extensions: [mp4, webm]
+          extensions:
+            - mp4
+            - webm
 
       - name: moment_video_2
         label: Beyond the Microphone - Video 2
         type: file
         options:
-          extensions: [mp4, webm]
+          extensions:
+            - mp4
+            - webm
 
       - name: moment_video_3
         label: Beyond the Microphone - Video 3
         type: file
         options:
-          extensions: [mp4, webm]
-        label: Host Photograph
-        type: image
+          extensions:
+            - mp4
+            - webm
 
   - name: about
     label: About the Podcast
@@ -108,9 +128,11 @@ content:
       - name: heading
         label: Section Heading
         type: string
+
       - name: description
         label: Podcast Description
         type: text
+
       - name: candid_photo
         label: Candid Podcast Still
         type: image
@@ -124,9 +146,11 @@ content:
       - name: youtube
         label: YouTube Channel URL
         type: string
+
       - name: instagram
         label: Instagram Profile URL
         type: string
+
       - name: linkedin
         label: LinkedIn Profile URL
         type: string
@@ -140,9 +164,11 @@ content:
       - name: heading
         label: Guest Invitation Heading
         type: string
+
       - name: description
         label: Guest Invitation Text
         type: text
+
       - name: email
         label: Enquiry Email Address
         type: string
