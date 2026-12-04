@@ -1,15 +1,8 @@
 {
-  "title": "Episode 1 | Convos with Bhavee",
-  "slug": "episode-1",
-  "guest": "Guest name to be added",
-  "profession": "",
-  "description": "Our first podcast conversation. Watch the full episode to discover the journey, experiences and perspectives shared by our guest.",
-  "guest_bio": "Guest biography to be added after confirmation.",
-  "episode_number": "01",
+  "title": "Episode 1 | Beyond followers and fame- Dia’s untold story| Convos With Bhavee",
+  "guest": "Dia Rathod",
+  "description": "What lies beyond followers and fame? In our first episode, Dia Rathod shares her journey as a content creator, the experiences that shaped her, the challenges behind the camera and the stories that make her life truly unscripted.\nJoin us for a conversation that goes beyond social media and into the person behind the screen.",
+  "thumbnail": "/images/Podcast Thumbnail - Dia Rathod.jpg",
   "youtube_url": "https://www.youtube.com/watch?v=WxHdcJlaZHI",
-  "thumbnail": "https://img.youtube.com/vi/WxHdcJlaZHI/hqdefault.jpg",
-  "published": true,
-  "takeaway_1": "",
-  "takeaway_2": "",
-  "takeaway_3": ""
+  "published": true
 }
