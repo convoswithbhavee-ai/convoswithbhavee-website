@@ -45,3 +45,16 @@
 .contact-page .guest-form{margin-top:22px}.contact-page .guest-form button{cursor:pointer}
 .contact-page .guest-form button:disabled{opacity:.55;cursor:not-allowed}.consent-row{display:flex;align-items:flex-start;gap:8px;font-size:12px!important;font-weight:400!important}.consent-row input{margin:3px 2px 0 0;width:16px;flex:0 0 16px}.consent-row a{text-decoration:underline}.bot-check{position:absolute;left:-10000px;width:1px;height:1px;overflow:hidden}.legal-page{max-width:950px}.legal-page h2{font-size:25px;margin:34px 0 10px}.legal-page p{line-height:1.75}.legal-note{color:#806e67;font-size:12px}
 @media(max-width:760px){.pillars-expandable{padding-top:25px}.pillar-square{max-width:100%}.episode-card .episode-photo{aspect-ratio:1/1}.footer .footer-brand img{width:70px;height:70px}}
+
+/* Convos with Bhavee - Episode thumbnail fix */
+
+.episode-photo,
+.episode-photo.has-image {
+  aspect-ratio: 16 / 9;
+  height: auto;
+  min-height: 0;
+  background-size: contain;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-color: #f0e8df;
+}
