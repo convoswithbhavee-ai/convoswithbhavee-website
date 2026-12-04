@@ -11,19 +11,26 @@
 .social-links a{display:inline-block;color:inherit;text-decoration:none;border:1px solid currentColor;padding:10px 18px;margin:4px;font-size:12px;letter-spacing:.12em}
 .social-links a:hover{text-decoration:underline}
 
-.site-header .brand {
-  display: inline-flex;
-  align-items: center;
-}
-
-.site-header #site-logo {
-  width: auto;
-  max-width: 150px;
-  max-height: 65px;
-  object-fit: contain;
-}
-
-.site-header #site-logo[hidden],
-.site-header #logo-fallback[hidden] {
-  display: none;
-}
+/* Site-wide multipage extensions. Existing palette and layout retained. */
+.site-header .brand{min-width:68px;align-items:flex-start}
+.site-header #site-logo{display:block;width:64px;height:64px;object-fit:contain}
+.site-header #site-logo[hidden],.site-header #logo-fallback[hidden]{display:none}
+.page-intro{padding-top:68px;padding-bottom:64px}
+.page-intro h1,.host-page h1,.contact-page h1{font-size:clamp(36px,4.4vw,67px);max-width:900px;margin:15px 0 18px}
+.page-intro .readable{max-width:920px}
+.readable{max-width:950px}.readable p{margin:0 0 18px}
+.page-script{font-family:'Libre Baskerville',Georgia,serif;font-style:italic;color:#b1778b;font-size:clamp(16px,1.6vw,23px);margin:9px 0 22px}
+.pillars-panel{padding:65px 0;background:var(--blush-soft)}.pillars-panel h2{margin:10px 0 28px}.pillars.compact{padding:10px 0 0;gap:35px}
+.philosophy{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center;padding:78px 0}.philosophy h2{margin:10px 0 18px}.philosophy-photo{aspect-ratio:1.45;min-height:260px}
+.quote-band{background:var(--cream-deep);padding:42px 0}.quote-band p{font:italic clamp(18px,2.2vw,28px)/1.5 'Libre Baskerville',Georgia,serif;max-width:900px;margin:auto}
+.host-page{display:grid;grid-template-columns:1.05fr 1fr;align-items:center;gap:70px;padding:68px 0 75px}.host-portrait{aspect-ratio:1.04;min-height:420px}.host-page .host-subtitle{margin-top:8px}.host-biography p{font-size:15px}
+.moments-band{background:var(--blush-soft);padding:72px 0}.moments-band h2{margin:10px 0 28px}.moments-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}.moments-grid .photo-placeholder{aspect-ratio:1.08}
+.milestones{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center;padding:75px 0}.milestones h2{margin:10px 0 15px}.achievement-list p{padding:17px 0;border-bottom:1px solid #d9c9c2}
+.all-episodes .episode-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:23px}.all-episodes .episode-body{padding:20px 17px}.all-episodes .episode-body h3{font-size:20px}.all-episodes .episode-photo{aspect-ratio:1.75}.load-more{display:flex;margin:35px auto 0}.load-more[hidden]{display:none}
+.episode-detail{padding-top:60px;padding-bottom:90px}.episode-detail h1{font-size:clamp(35px,4vw,59px);max-width:980px;margin:10px 0}.video-shell{background:var(--ink);color:white;aspect-ratio:16/8.1;max-height:580px;margin-top:30px}.video-shell iframe{width:100%;height:100%;border:0}.video-placeholder{height:100%;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:10px}.video-placeholder span{font-size:50px}.video-placeholder p{font-size:12px}.episode-detail-grid{display:grid;grid-template-columns:1.1fr .82fr;gap:100px;margin-top:70px}.episode-detail-grid h2{font-size:30px;margin-bottom:15px}.episode-detail-grid h3{font-size:20px;margin:22px 0 12px}.guest-aside{background:var(--blush-soft);padding:26px}.guest-image{aspect-ratio:2.1;margin:15px 0}.guest-socials{display:flex;flex-wrap:wrap;gap:12px;font-size:13px;margin:15px 0}.guest-socials a{text-decoration:underline}.share-buttons{display:flex;flex-wrap:wrap;gap:9px}.share-buttons .btn{padding:9px 13px;letter-spacing:.08em}
+.related-band{background:var(--cream-deep);padding:65px 0}.related-band h2{margin:8px 0 29px}
+.guest-info{display:grid;grid-template-columns:1fr 1fr;gap:30px;padding-bottom:65px}.soft-panel,.warm-panel{padding:32px}.soft-panel{background:var(--blush-soft)}.warm-panel{background:var(--cream-deep)}.soft-panel h3,.warm-panel h3{margin-bottom:15px}.form-section{padding:25px 0 80px}.form-section>.center{max-width:730px;margin:auto}.form-section h2{margin:10px 0 12px}
+.google-form-container{width:100%;max-width:100%;min-width:0;overflow:hidden}.google-form-container iframe{display:block;width:100%;height:1250px;border:0;background:#fff}.form-section .google-form-container{max-width:850px;margin:30px auto 0}
+.contact-page{display:grid;grid-template-columns:1fr 1fr;gap:78px;padding-top:70px;padding-bottom:80px;align-items:start}.contact-page h1{font-size:clamp(36px,4vw,60px)}.contact-details{background:var(--blush-soft);padding:28px;margin-top:28px}.contact-details p{font-size:14px;margin:0 0 12px}.contact-details p:last-child{margin-bottom:0}.contact-form-heading{font-size:28px;margin:0 0 12px}.contact-form-outer>p{font-size:13px}.contact-page .google-form-container iframe{height:1180px}.text-link{text-decoration:underline;text-underline-offset:2px}
+@media(max-width:1000px){.all-episodes .episode-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.contact-page,.episode-detail-grid{gap:38px}}
+@media(max-width:760px){.page-intro{padding:42px 0}.page-intro h1,.host-page h1,.contact-page h1{font-size:clamp(36px,9vw,52px)}.pillars-panel{padding:52px 0}.pillars.compact{grid-template-columns:1fr}.philosophy,.host-page,.milestones,.contact-page,.episode-detail-grid,.guest-info{grid-template-columns:1fr;gap:30px}.philosophy,.milestones{padding:52px 0}.host-page{padding:50px 0}.host-portrait{min-height:320px}.moments-band{padding:55px 0}.moments-grid{grid-template-columns:1fr 1fr;gap:12px}.moments-grid .photo-placeholder:last-child{grid-column:1/-1;aspect-ratio:2}.all-episodes .episode-grid{grid-template-columns:1fr}.episode-detail{padding:45px 0}.video-shell{aspect-ratio:16/9}.episode-detail-grid{margin-top:40px}.contact-page{padding:45px 0}.google-form-container iframe,.contact-page .google-form-container iframe{height:1450px}.form-section{padding:25px 0 55px}}
