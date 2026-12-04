@@ -25,7 +25,18 @@ content:
       - name: website_logo
         label: Website Logo
         type: image
+        
+      - name: pillar_image_1
+        label: The Untold Story Image
+        type: image
 
+      - name: pillar_image_2
+        label: The Unseen Reality Image
+        type: image
+
+      - name: pillar_image_3
+        label: The Perspective Image
+        type: image
   - name: episodes
     label: Podcast Episodes
     type: collection
