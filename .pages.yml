@@ -79,6 +79,23 @@ content:
         label: About Bhavee
         type: text
       - name: portrait
+      - name: moment_video_1
+        label: Beyond the Microphone - Video 1
+        type: file
+        options:
+          extensions: [mp4, webm]
+
+      - name: moment_video_2
+        label: Beyond the Microphone - Video 2
+        type: file
+        options:
+          extensions: [mp4, webm]
+
+      - name: moment_video_3
+        label: Beyond the Microphone - Video 3
+        type: file
+        options:
+          extensions: [mp4, webm]
         label: Host Photograph
         type: image
 
