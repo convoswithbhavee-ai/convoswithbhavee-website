@@ -94,6 +94,9 @@ content:
       - name: description
         label: Podcast Description
         type: text
+      - name: candid_photo
+        label: Candid Podcast Still
+        type: image
 
   - name: social
     label: Social Media Links
