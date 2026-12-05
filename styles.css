@@ -1,9 +1,7 @@
 
 @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap');
 
-/* =========================================
-   Global colors and base styling
-   ========================================= */
+/* Global colors */
 
 :root {
   --cream: #faf6f1;
@@ -16,6 +14,8 @@
   --muted: #665853;
   --max: 1190px;
 }
+
+/* Global styling */
 
 * {
   box-sizing: border-box;
@@ -76,9 +76,7 @@ button {
   top: 12px;
 }
 
-/* =========================================
-   Typography
-   ========================================= */
+/* Typography */
 
 h1,
 h2,
@@ -107,17 +105,17 @@ p {
   margin: 0 0 16px;
 }
 
+/* All pink section labels increased by 2px */
+
 .eyebrow {
   color: #a15b70;
-  font-size: 11px;
+  font-size: 13px;
   letter-spacing: 0.27em;
   font-weight: 700;
   line-height: 1.7;
 }
 
-/* =========================================
-   Header and navigation
-   ========================================= */
+/* Header */
 
 .site-header {
   background: var(--cream);
@@ -176,9 +174,7 @@ p {
   display: none;
 }
 
-/* =========================================
-   Buttons
-   ========================================= */
+/* Buttons */
 
 .btn {
   display: inline-flex;
@@ -217,9 +213,7 @@ p {
   background: #efe2dc;
 }
 
-/* =========================================
-   Homepage hero
-   ========================================= */
+/* Homepage hero */
 
 .hero {
   display: grid;
@@ -280,9 +274,7 @@ p {
   min-height: 330px;
 }
 
-/* =========================================
-   Homepage about section
-   ========================================= */
+/* About band */
 
 .about-band {
   background: var(--blush-soft);
@@ -298,9 +290,7 @@ p {
   margin: 0 auto 24px;
 }
 
-/* =========================================
-   Conversation pillars
-   ========================================= */
+/* Conversation pillars */
 
 .pillars {
   display: grid;
@@ -330,9 +320,7 @@ p {
   font-size: 14px;
 }
 
-/* =========================================
-   Homepage episodes
-   ========================================= */
+/* Homepage episodes */
 
 .episodes-band {
   background: var(--cream-deep);
@@ -362,7 +350,7 @@ p {
 }
 
 .episode-body .eyebrow {
-  font-size: 10px;
+  font-size: 12px;
   margin-bottom: 10px;
 }
 
@@ -390,9 +378,7 @@ p {
   margin-top: 26px;
 }
 
-/* =========================================
-   Homepage host section
-   ========================================= */
+/* Homepage host */
 
 .host {
   display: grid;
@@ -423,9 +409,7 @@ p {
   margin-top: 13px;
 }
 
-/* =========================================
-   Guest invitation
-   ========================================= */
+/* Guest invitation */
 
 .guest-band {
   background: var(--ink);
@@ -446,9 +430,7 @@ p {
   margin: 0 auto 22px;
 }
 
-/* =========================================
-   Connect and social links
-   ========================================= */
+/* Connect */
 
 .connect {
   padding-top: 72px;
@@ -488,9 +470,7 @@ p {
   font-weight: 500;
 }
 
-/* =========================================
-   Contact sections
-   ========================================= */
+/* Contact forms */
 
 .contact-band {
   background: var(--blush-soft);
@@ -545,9 +525,7 @@ p {
   color: #695353;
 }
 
-/* =========================================
-   Footer
-   ========================================= */
+/* Footer */
 
 .footer {
   background: #f0e7df;
@@ -606,12 +584,9 @@ p {
   display: block;
 }
 
-/* =========================================
-   Tablet responsiveness
-   ========================================= */
+/* Tablet */
 
 @media (max-width: 1000px) {
-
   .container {
     width: min(calc(100% - 48px), var(--max));
   }
@@ -637,12 +612,9 @@ p {
   }
 }
 
-/* =========================================
-   Mobile responsiveness
-   ========================================= */
+/* Mobile */
 
 @media (max-width: 760px) {
-
   .container {
     width: calc(100% - 36px);
   }
@@ -777,15 +749,14 @@ p {
     display: none;
   }
 
+  /* All pink labels on mobile */
   .eyebrow {
-    font-size: 10px;
+    font-size: 12px;
     letter-spacing: 0.18em;
   }
 }
 
-/* =========================================
-   Accessibility
-   ========================================= */
+/* Accessibility */
 
 @media (prefers-reduced-motion: reduce) {
   html {
@@ -797,9 +768,7 @@ p {
   }
 }
 
-/* =========================================
-   CMS-controlled photographs
-   ========================================= */
+/* CMS photographs */
 
 .photo-placeholder.has-image {
   background-position: center;
@@ -831,9 +800,7 @@ p {
   text-decoration: underline;
 }
 
-/* =========================================
-   Multipage website extensions
-   ========================================= */
+/* Multipage header */
 
 .site-header .brand {
   min-width: 68px;
@@ -1236,12 +1203,9 @@ p {
   text-underline-offset: 2px;
 }
 
-/* =========================================
-   Multipage tablet styling
-   ========================================= */
+/* Tablet multipage */
 
 @media (max-width: 1000px) {
-
   .all-episodes .episode-grid {
     grid-template-columns: repeat(3, minmax(0, 1fr));
   }
@@ -1252,12 +1216,9 @@ p {
   }
 }
 
-/* =========================================
-   Multipage mobile styling
-   ========================================= */
+/* Mobile multipage */
 
 @media (max-width: 760px) {
-
   .page-intro {
     padding: 42px 0;
   }
@@ -1343,9 +1304,7 @@ p {
   }
 }
 
-/* =========================================
-   December 2026 refinements
-   ========================================= */
+/* December refinements */
 
 .pillars-expandable[hidden] {
   display: none !important;
@@ -1463,10 +1422,7 @@ p {
   font-size: 12px;
 }
 
-/* Mobile refinements */
-
 @media (max-width: 760px) {
-
   .pillars-expandable {
     padding-top: 25px;
   }
@@ -1485,9 +1441,7 @@ p {
   }
 }
 
-/* =========================================
-   Episode thumbnail fix
-   ========================================= */
+/* Episode thumbnail fix */
 
 .episode-photo,
 .episode-photo.has-image {
@@ -1500,59 +1454,42 @@ p {
   background-color: #f0e8df;
 }
 
-/* =========================================
-   About the Podcast
-   Final font size update
-   Desktop and mobile
-   ========================================= */
-
-/* Highlighted subtitle */
+/* About the Podcast typography */
 
 .page-intro .page-script {
   font-size: clamp(18px, calc(1.6vw + 2px), 25px);
 }
 
-/* Three Conversation Pillars label */
-
 .pillars-panel .eyebrow {
-  font-size: 13px;
+  font-size: 15px;
 }
-
-/* What Every Episode Explores heading */
 
 .pillars-panel h2 {
   font-size: clamp(30px, calc(3.2vw + 2px), 45px);
 }
 
-/* Pillar numbers */
-
 .pillars-panel .number {
   font-size: 14px;
 }
 
-/* Pillar titles */
-
 .pillars-panel .pillars h3 {
   font-size: 27px;
 }
-
-/* Pillar descriptions */
 
 .pillars-panel .pillars p {
   font-size: 16px;
   line-height: 1.75;
 }
 
-/* Mobile font sizes */
+/* About the Podcast mobile typography */
 
 @media (max-width: 760px) {
-
   .page-intro .page-script {
     font-size: 18px;
   }
 
   .pillars-panel .eyebrow {
-    font-size: 12px;
+    font-size: 14px;
   }
 
   .pillars-panel h2 {
@@ -1571,5 +1508,40 @@ p {
     font-size: 16px;
     line-height: 1.7;
   }
+}
 
+/* Final global pink heading adjustments */
+
+/* Desktop: Contact, Episodes, The Host,
+   About the Podcast, Moments, Journey,
+   Keep Exploring, Be a Guest and others */
+
+.eyebrow {
+  font-size: 13px;
+}
+
+/* Existing special labels also increased by 2px */
+
+.episode-body .eyebrow {
+  font-size: 12px;
+}
+
+.pillars-panel .eyebrow {
+  font-size: 15px;
+}
+
+/* Mobile pink labels */
+
+@media (max-width: 760px) {
+  .eyebrow {
+    font-size: 12px;
+  }
+
+  .episode-body .eyebrow {
+    font-size: 12px;
+  }
+
+  .pillars-panel .eyebrow {
+    font-size: 14px;
+  }
 }
