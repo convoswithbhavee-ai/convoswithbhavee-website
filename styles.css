@@ -1,7 +1,9 @@
 
 @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap');
 
-/* Global colors */
+/* =========================================
+   Global design
+   ========================================= */
 
 :root {
   --cream: #faf6f1;
@@ -14,8 +16,6 @@
   --muted: #665853;
   --max: 1190px;
 }
-
-/* Global styling */
 
 * {
   box-sizing: border-box;
@@ -76,7 +76,9 @@ button {
   top: 12px;
 }
 
-/* Typography */
+/* =========================================
+   Typography
+   ========================================= */
 
 h1,
 h2,
@@ -105,7 +107,7 @@ p {
   margin: 0 0 16px;
 }
 
-/* All pink section labels increased by 2px */
+/* Pink labels enlarged by 2px */
 
 .eyebrow {
   color: #a15b70;
@@ -115,7 +117,9 @@ p {
   line-height: 1.7;
 }
 
-/* Header */
+/* =========================================
+   Header and navigation
+   ========================================= */
 
 .site-header {
   background: var(--cream);
@@ -174,7 +178,9 @@ p {
   display: none;
 }
 
-/* Buttons */
+/* =========================================
+   Buttons
+   ========================================= */
 
 .btn {
   display: inline-flex;
@@ -213,7 +219,9 @@ p {
   background: #efe2dc;
 }
 
-/* Homepage hero */
+/* =========================================
+   Homepage hero
+   ========================================= */
 
 .hero {
   display: grid;
@@ -274,7 +282,9 @@ p {
   min-height: 330px;
 }
 
-/* About band */
+/* =========================================
+   About band
+   ========================================= */
 
 .about-band {
   background: var(--blush-soft);
@@ -290,7 +300,9 @@ p {
   margin: 0 auto 24px;
 }
 
-/* Conversation pillars */
+/* =========================================
+   Conversation pillars
+   ========================================= */
 
 .pillars {
   display: grid;
@@ -320,7 +332,9 @@ p {
   font-size: 14px;
 }
 
-/* Homepage episodes */
+/* =========================================
+   Episodes
+   ========================================= */
 
 .episodes-band {
   background: var(--cream-deep);
@@ -378,7 +392,9 @@ p {
   margin-top: 26px;
 }
 
-/* Homepage host */
+/* =========================================
+   Homepage host
+   ========================================= */
 
 .host {
   display: grid;
@@ -409,7 +425,9 @@ p {
   margin-top: 13px;
 }
 
-/* Guest invitation */
+/* =========================================
+   Guest invitation
+   ========================================= */
 
 .guest-band {
   background: var(--ink);
@@ -430,7 +448,9 @@ p {
   margin: 0 auto 22px;
 }
 
-/* Connect */
+/* =========================================
+   Connect
+   ========================================= */
 
 .connect {
   padding-top: 72px;
@@ -470,7 +490,9 @@ p {
   font-weight: 500;
 }
 
-/* Contact forms */
+/* =========================================
+   Contact forms
+   ========================================= */
 
 .contact-band {
   background: var(--blush-soft);
@@ -525,7 +547,9 @@ p {
   color: #695353;
 }
 
-/* Footer */
+/* =========================================
+   Footer
+   ========================================= */
 
 .footer {
   background: #f0e7df;
@@ -584,7 +608,9 @@ p {
   display: block;
 }
 
-/* Tablet */
+/* =========================================
+   Tablet
+   ========================================= */
 
 @media (max-width: 1000px) {
   .container {
@@ -612,7 +638,9 @@ p {
   }
 }
 
-/* Mobile */
+/* =========================================
+   Mobile navigation and layout
+   ========================================= */
 
 @media (max-width: 760px) {
   .container {
@@ -749,14 +777,15 @@ p {
     display: none;
   }
 
-  /* All pink labels on mobile */
   .eyebrow {
     font-size: 12px;
     letter-spacing: 0.18em;
   }
 }
 
-/* Accessibility */
+/* =========================================
+   Accessibility
+   ========================================= */
 
 @media (prefers-reduced-motion: reduce) {
   html {
@@ -768,7 +797,9 @@ p {
   }
 }
 
-/* CMS photographs */
+/* =========================================
+   CMS-controlled photographs
+   ========================================= */
 
 .photo-placeholder.has-image {
   background-position: center;
@@ -800,7 +831,9 @@ p {
   text-decoration: underline;
 }
 
-/* Multipage header */
+/* =========================================
+   Multipage header
+   ========================================= */
 
 .site-header .brand {
   min-width: 68px;
@@ -819,7 +852,9 @@ p {
   display: none;
 }
 
-/* About the Podcast */
+/* =========================================
+   About the Podcast
+   ========================================= */
 
 .page-intro {
   padding-top: 68px;
@@ -868,7 +903,9 @@ p {
   gap: 35px;
 }
 
-/* Philosophy */
+/* =========================================
+   Philosophy section
+   ========================================= */
 
 .philosophy {
   display: grid;
@@ -899,7 +936,9 @@ p {
   margin: auto;
 }
 
-/* Meet Bhavee */
+/* =========================================
+   Meet Bhavee
+   ========================================= */
 
 .host-page {
   display: grid;
@@ -962,7 +1001,9 @@ p {
   border-bottom: 1px solid #d9c9c2;
 }
 
-/* Episode listing */
+/* =========================================
+   All episodes listing
+   ========================================= */
 
 .all-episodes .episode-grid {
   grid-template-columns: repeat(4, minmax(0, 1fr));
@@ -990,7 +1031,9 @@ p {
   display: none;
 }
 
-/* Episode detail */
+/* =========================================
+   Episode details
+   ========================================= */
 
 .episode-detail {
   padding-top: 60px;
@@ -1084,8 +1127,6 @@ p {
   letter-spacing: 0.08em;
 }
 
-/* Related episodes */
-
 .related-band {
   background: var(--cream-deep);
   padding: 65px 0;
@@ -1095,7 +1136,9 @@ p {
   margin: 8px 0 29px;
 }
 
-/* Guest pages */
+/* =========================================
+   Guest pages
+   ========================================= */
 
 .guest-info {
   display: grid;
@@ -1155,7 +1198,9 @@ p {
   margin: 30px auto 0;
 }
 
-/* Contact page */
+/* =========================================
+   Contact page
+   ========================================= */
 
 .contact-page {
   display: grid;
@@ -1203,7 +1248,9 @@ p {
   text-underline-offset: 2px;
 }
 
-/* Tablet multipage */
+/* =========================================
+   Multipage tablet layout
+   ========================================= */
 
 @media (max-width: 1000px) {
   .all-episodes .episode-grid {
@@ -1216,7 +1263,9 @@ p {
   }
 }
 
-/* Mobile multipage */
+/* =========================================
+   Multipage mobile layout
+   ========================================= */
 
 @media (max-width: 760px) {
   .page-intro {
@@ -1304,7 +1353,9 @@ p {
   }
 }
 
-/* December refinements */
+/* =========================================
+   December refinements
+   ========================================= */
 
 .pillars-expandable[hidden] {
   display: none !important;
@@ -1441,7 +1492,9 @@ p {
   }
 }
 
-/* Episode thumbnail fix */
+/* =========================================
+   Episode thumbnail correction
+   ========================================= */
 
 .episode-photo,
 .episode-photo.has-image {
@@ -1454,7 +1507,9 @@ p {
   background-color: #f0e8df;
 }
 
-/* About the Podcast typography */
+/* =========================================
+   About the Podcast typography
+   ========================================= */
 
 .page-intro .page-script {
   font-size: clamp(18px, calc(1.6vw + 2px), 25px);
@@ -1480,8 +1535,6 @@ p {
   font-size: 16px;
   line-height: 1.75;
 }
-
-/* About the Podcast mobile typography */
 
 @media (max-width: 760px) {
   .page-intro .page-script {
@@ -1510,49 +1563,15 @@ p {
   }
 }
 
-/* Final global pink heading adjustments */
-
-/* Desktop: Contact, Episodes, The Host,
-   About the Podcast, Moments, Journey,
-   Keep Exploring, Be a Guest and others */
-
-.eyebrow {
-  font-size: 13px;
-}
-
-/* Existing special labels also increased by 2px */
-
-.episode-body .eyebrow {
-  font-size: 12px;
-}
-
-.pillars-panel .eyebrow {
-  font-size: 15px;
-}
-
-/* Mobile pink labels */
-
-@media (max-width: 760px) {
-  .eyebrow {
-    font-size: 12px;
-  }
-
-  .episode-body .eyebrow {
-    font-size: 12px;
-  }
-
-  .pillars-panel .eyebrow {
-    font-size: 14px;
-  }
-}
-
 /* =========================================
-   Homepage mobile responsiveness fixes
+   Site-wide mobile responsiveness fixes
+   All website pages
    ========================================= */
 
 @media (max-width: 760px) {
 
   /* Prevent horizontal page overflow */
+
   html,
   body {
     width: 100%;
@@ -1560,15 +1579,12 @@ p {
     overflow-x: clip;
   }
 
-  /* Keep sections within mobile screen */
-  .hero,
-  .about-band,
-  .episodes-band,
-  .host,
-  .guest-band,
-  .connect,
-  .contact-band,
-  .footer {
+  /* Keep all page sections within the viewport */
+
+  main,
+  section,
+  header,
+  footer {
     max-width: 100%;
     min-width: 0;
   }
@@ -1580,14 +1596,50 @@ p {
     margin-right: auto;
   }
 
-  /* Hero becomes a single column */
-  .hero {
-    display: grid;
+  /* All media responsive */
+
+  img,
+  video,
+  iframe {
+    max-width: 100%;
+  }
+
+  img {
+    height: auto;
+  }
+
+  /* Protect against long text overflow */
+
+  h1,
+  h2,
+  h3,
+  p,
+  a {
+    overflow-wrap: break-word;
+  }
+
+  /* Consistent single-column mobile layouts */
+
+  .hero,
+  .host,
+  .host-page,
+  .milestones,
+  .philosophy,
+  .contact-page,
+  .contact-grid,
+  .episode-detail-grid,
+  .guest-info {
     grid-template-columns: minmax(0, 1fr);
     gap: 28px;
+    min-width: 0;
+  }
+
+  /* Homepage hero */
+
+  .hero {
     min-height: 0;
-    padding-top: 35px;
-    padding-bottom: 45px;
+    padding-top: 38px;
+    padding-bottom: 48px;
   }
 
   .hero-copy {
@@ -1596,7 +1648,6 @@ p {
     min-width: 0;
   }
 
-  /* Show the entire podcast image */
   .hero-media {
     width: 100%;
     max-width: 100%;
@@ -1610,7 +1661,6 @@ p {
     overflow: hidden;
   }
 
-  /* Make sure actual images fit */
   .hero-media img {
     display: block;
     width: 100%;
@@ -1618,7 +1668,8 @@ p {
     object-fit: contain;
   }
 
-  /* Responsive action buttons */
+  /* Hero buttons */
+
   .hero .actions {
     display: flex;
     flex-wrap: wrap;
@@ -1631,12 +1682,13 @@ p {
     letter-spacing: 0.12em;
   }
 
-  /* Remove repeated About the Podcast label */
+  /* Homepage About the Podcast */
+  /* Hide duplicate small label on mobile */
+
   .about-band .eyebrow {
     display: none;
   }
 
-  /* Keep the main About heading */
   .about-band {
     width: 100%;
     padding: 55px 0 60px;
@@ -1650,7 +1702,6 @@ p {
   .about-band h2 {
     font-size: clamp(28px, 7vw, 36px);
     line-height: 1.2;
-    overflow-wrap: break-word;
     margin-bottom: 22px;
   }
 
@@ -1660,17 +1711,188 @@ p {
     max-width: 100%;
   }
 
-  /* Prevent wide media and grids */
-  img,
-  video,
-  iframe {
+  /* About the Podcast page */
+
+  .page-intro,
+  .pillars-panel {
+    width: 100%;
     max-width: 100%;
   }
 
-  .episode-grid,
   .pillars,
-  .footer-grid {
+  .pillars.compact {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .pillar-square {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  /* Episode cards */
+
+  .episode-grid,
+  .all-episodes .episode-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .episode-card {
     min-width: 0;
+    width: 100%;
+  }
+
+  .episode-photo,
+  .episode-photo.has-image {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    background-size: contain;
+  }
+
+  /* Episode detail pages */
+
+  .episode-detail {
+    width: calc(100% - 36px);
+  }
+
+  .episode-detail-grid {
+    margin-top: 35px;
+  }
+
+  .video-shell {
+    width: 100%;
+    max-width: 100%;
+    aspect-ratio: 16 / 9;
+  }
+
+  .guest-aside {
+    min-width: 0;
+    width: 100%;
+  }
+
+  .share-buttons {
+    display: flex;
+    flex-wrap: wrap;
+  }
+
+  /* Meet Bhavee portrait */
+
+  .host-page {
+    padding-top: 48px;
+    padding-bottom: 55px;
+  }
+
+  .host-portrait {
+    width: 100%;
+    min-height: 0;
+  }
+
+  /* Three 9:16 vertical videos */
+
+  .moments-grid {
+    grid-template-columns: minmax(0, 1fr);
+    max-width: 390px;
+    margin-left: auto;
+    margin-right: auto;
+    gap: 24px;
+  }
+
+  .moment-video-card {
+    width: 100%;
+    max-width: 100%;
+    aspect-ratio: 9 / 16;
+  }
+
+  .moment-video {
+    max-width: 100%;
+  }
+
+  /* Journey */
+
+  .milestones {
+    padding-top: 55px;
+    padding-bottom: 60px;
+  }
+
+  /* Contact page */
+
+  .contact-page {
+    padding-top: 45px;
+    padding-bottom: 60px;
+  }
+
+  .contact-form-outer,
+  .contact-intro,
+  .contact-details {
+    width: 100%;
+    min-width: 0;
+    max-width: 100%;
+  }
+
+  .guest-form {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .guest-form input:not([type="checkbox"]),
+  .guest-form textarea {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  /* Embedded Google Forms */
+
+  .google-form-container {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    overflow: hidden;
+  }
+
+  .google-form-container iframe {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  /* Footer */
+
+  .footer {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .footer-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 30px;
+  }
+
+  .footer-grid > div:first-child {
+    grid-column: auto;
+  }
+
+}
+
+/* =========================================
+   Extra-small devices
+   ========================================= */
+
+@media (max-width: 380px) {
+
+  .container {
+    width: calc(100% - 28px);
+  }
+
+  .hero .actions .btn {
+    font-size: 10px;
+    padding: 11px 13px;
+  }
+
+  .share-buttons .btn {
+    font-size: 10px;
+  }
+
+  .about-band .container,
+  .episode-detail {
+    width: calc(100% - 28px);
   }
 
 }
