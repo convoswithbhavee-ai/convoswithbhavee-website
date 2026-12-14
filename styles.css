@@ -1896,3 +1896,42 @@ p {
   }
 
 }
+
+/* =========================================
+   Meet Bhavee - Full portrait image fix
+   Desktop and Mobile
+   ========================================= */
+
+.host-page .host-portrait {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 5;
+  min-height: 0;
+
+  background-size: contain !important;
+  background-position: center center !important;
+  background-repeat: no-repeat !important;
+  background-color: #faf6f1;
+}
+
+/* Tablet */
+
+@media (max-width: 1000px) {
+  .host-page .host-portrait {
+    width: 100%;
+    aspect-ratio: 4 / 5;
+    min-height: 0;
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 760px) {
+  .host-page .host-portrait {
+    width: 100%;
+    max-width: 100%;
+    aspect-ratio: 4 / 5;
+    min-height: 0;
+    background-size: contain !important;
+  }
+}
